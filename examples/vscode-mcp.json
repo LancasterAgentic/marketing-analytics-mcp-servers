@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "teachable": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/teachable"
+    },
+    "marketo": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/marketo"
+    },
+    "convertkit": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/convertkit"
+    }
+  }
+}
