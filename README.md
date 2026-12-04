@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Marketing & Analytics by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/marketing-analytics/](https://lancasteragentic.github.io/marketing-analytics/) and live at [https://universalmcp.app/category/marketing-and-analytics](https://universalmcp.app/category/marketing-and-analytics):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Email Marketing, Newsletters & Deliverability](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers/blob/main/industries/email-marketing-newsletters-mcp-servers.md)** | 391 | [Docs Page](https://lancasteragentic.github.io/marketing-analytics/email-marketing-newsletters/) |
+| **[SEO, Search Console & Keyword Intelligence](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers/blob/main/industries/seo-search-analytics-mcp-servers.md)** | 1,222 | [Docs Page](https://lancasteragentic.github.io/marketing-analytics/seo-search-analytics/) |
+| **[Social Media Scheduling & Community Management](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers/blob/main/industries/social-media-management-mcp-servers.md)** | 1,392 | [Docs Page](https://lancasteragentic.github.io/marketing-analytics/social-media-management/) |
+| **[Paid Search, Paid Social & Ad Attribution](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers/blob/main/industries/paid-ads-attribution-mcp-servers.md)** | 406 | [Docs Page](https://lancasteragentic.github.io/marketing-analytics/paid-ads-attribution/) |
+| **[Marketing Automation & Lifecycle Journeys](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers/blob/main/industries/marketing-automation-journeys-mcp-servers.md)** | 366 | [Docs Page](https://lancasteragentic.github.io/marketing-analytics/marketing-automation-journeys/) |
+| **[SMS Marketing, WhatsApp & Mobile Push](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers/blob/main/industries/sms-mobile-messaging-mcp-servers.md)** | 466 | [Docs Page](https://lancasteragentic.github.io/marketing-analytics/sms-mobile-messaging/) |
+| **[Influencer, Creator & Affiliate Marketing](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers/blob/main/industries/influencer-affiliate-marketing-mcp-servers.md)** | 523 | [Docs Page](https://lancasteragentic.github.io/marketing-analytics/influencer-affiliate-marketing/) |
+| **[CRO, A/B Testing, Landing Pages & Heatmaps](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers/blob/main/industries/cro-ab-testing-heatmaps-mcp-servers.md)** | 271 | [Docs Page](https://lancasteragentic.github.io/marketing-analytics/cro-ab-testing-heatmaps/) |
+| **[PR, Brand Monitoring & Competitive Intelligence](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers/blob/main/industries/pr-media-monitoring-mcp-servers.md)** | 615 | [Docs Page](https://lancasteragentic.github.io/marketing-analytics/pr-media-monitoring/) |
+| **[Content Marketing, CMS & Video Production](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers/blob/main/industries/content-cms-publishing-mcp-servers.md)** | 2,148 | [Docs Page](https://lancasteragentic.github.io/marketing-analytics/content-cms-publishing/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Marketing & Analytics Software Integrations
 
 | Software | Category | Description | Connect |
