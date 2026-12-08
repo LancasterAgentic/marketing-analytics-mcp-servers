@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "teachable": {
+      "url": "https://api.universalmcp.app/mcp/teachable"
+    },
+    "marketo": {
+      "url": "https://api.universalmcp.app/mcp/marketo"
+    },
+    "convertkit": {
+      "url": "https://api.universalmcp.app/mcp/convertkit"
+    }
+  }
+}
